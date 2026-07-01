@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0504/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 毘那夜迦誐那鉢底瑜伽悉地品祕要
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1273.xml
+    old_id: T21n1273
+hash: sha256:2b57daebfc1b83470344ea29163d4f81c3c4a80a5186c1ce59c1a81dcef23753

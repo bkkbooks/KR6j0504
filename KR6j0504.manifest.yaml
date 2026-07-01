@@ -1,0 +1,47 @@
+canonical_identifier: bkk:krp/KR6j0504/v1
+canonical_location: https://kanripo.org/bkk/KR6j0504/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 毘那夜迦誐那鉢底瑜伽悉地品祕要
+  identifiers:
+    alt_id:
+    - T21n1273
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1273.xml
+    old_id: T21n1273
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0504_000.yaml, hash: 'sha256:2b57daebfc1b83470344ea29163d4f81c3c4a80a5186c1ce59c1a81dcef23753'}
+  - {seq: 1, filename: KR6j0504_001.yaml, hash: 'sha256:199068e4b5826f7e6cb7f03bbd55e88edc38cbcf82f32c2d3f8c7e1f7d22f6e0'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0504_001.markers.yaml, hash: 'sha256:a96d4df02d73e7dba4df3cfb154a20fa74109b5a726c77ee46e66159282731e5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0504_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2079
+  label: '毘那夜迦誐那鉢底瑜伽悉地品
+
+    祕要'
+  type: juan
+  level: 1
+hash: sha256:3be24059a9d498b517d22143dc5e500cdbcdacb34ea6811eaf5d7726403b07ba
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
