@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0504_000.yaml, hash: 'sha256:2b57daebfc1b83470344ea29163d4f81c3c4a80a5186c1ce59c1a81dcef23753'}
-  - {seq: 1, filename: KR6j0504_001.yaml, hash: 'sha256:199068e4b5826f7e6cb7f03bbd55e88edc38cbcf82f32c2d3f8c7e1f7d22f6e0'}
+  - {seq: 1, filename: KR6j0504_001.yaml, hash: 'sha256:505b5888924d88b51aa81ad4ad263370ec068ed898a741e1f42f699c7f093cad'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0504_001.markers.yaml, hash: 'sha256:a96d4df02d73e7dba4df3cfb154a20fa74109b5a726c77ee46e66159282731e5'}
+  - {seq: 0, role: markers, filename: assets/KR6j0504_000.markers.yaml, hash: 'sha256:6da338052c94402f93839a49de4402e67789f411156c4020c2803d1b69078ea8'}
+  - {seq: 1, role: markers, filename: assets/KR6j0504_001.markers.yaml, hash: 'sha256:7fd228b72c20cf0b8c09702cbbf9ebe209319f48121363b705e46400884c90f4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -41,7 +42,4 @@ table_of_contents:
     祕要'
   type: juan
   level: 1
-hash: sha256:3be24059a9d498b517d22143dc5e500cdbcdacb34ea6811eaf5d7726403b07ba
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4458e10f043dede980e5eab58334fb5574b2ef05bc28fffd6271535dc423bb04
