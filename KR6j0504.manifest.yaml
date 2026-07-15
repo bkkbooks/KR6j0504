@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0504/v1
 canonical_location: https://kanripo.org/bkk/KR6j0504/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 毘那夜迦誐那鉢底瑜伽悉地品祕要
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0504_000.yaml, hash: 'sha256:2b57daebfc1b83470344ea29163d4f81c3c4a80a5186c1ce59c1a81dcef23753'}
-  - {seq: 1, filename: KR6j0504_001.yaml, hash: 'sha256:505b5888924d88b51aa81ad4ad263370ec068ed898a741e1f42f699c7f093cad'}
+  - {seq: 1, filename: KR6j0504_001.yaml, hash: 'sha256:e0c8c81ced6b4c7c00d8cea6f63369c234c6051921e8676e4303d363122bf21b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0504_000.markers.yaml, hash: 'sha256:6da338052c94402f93839a49de4402e67789f411156c4020c2803d1b69078ea8'}
-  - {seq: 1, role: markers, filename: assets/KR6j0504_001.markers.yaml, hash: 'sha256:7fd228b72c20cf0b8c09702cbbf9ebe209319f48121363b705e46400884c90f4'}
+  - {seq: 1, role: markers, filename: assets/KR6j0504_001.markers.yaml, hash: 'sha256:b5692ab1da13cfa9e9e74b9e8827dd7cd08391dbe26c054dbf61a283feaf7075'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,4 +42,7 @@ table_of_contents:
     祕要'
   type: juan
   level: 1
-hash: sha256:4458e10f043dede980e5eab58334fb5574b2ef05bc28fffd6271535dc423bb04
+hash: sha256:e9de69e77c4ecd2cac9ad08f069915d605ef45252cf283c5af3d1e76dc09eb3f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
